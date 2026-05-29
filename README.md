@@ -55,5 +55,5 @@ GNU GPL
 
 The underlying `mobsim` package can be installed from CRAN with
 `install.packages("CRAN")` or from GitHub with
-`remotes::install_github("MoBiodiv/mobsim")`. `mobsim` version 0.3.2 or above is
+`pak::pkg_install("MoBiodiv/mobsim")`. `mobsim` version 0.3.2 or above is
 needed.
